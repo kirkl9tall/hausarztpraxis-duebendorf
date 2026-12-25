@@ -1,0 +1,38 @@
+export default function sitemap() {
+  const baseUrl = 'https://hausarztpraxis-duebendorf.ch';
+  const lastMod = '2026-11-14';
+
+  const pages = [
+    { route: '', priority: 1.0, changeFrequency: 'weekly' },
+    { route: '/verkehrsmedizin', priority: 0.95, changeFrequency: 'weekly' },
+    { route: '/hausarzt-duebendorf', priority: 0.9, changeFrequency: 'weekly' },
+    { route: '/leistungen/akutsprechstunde', priority: 0.9, changeFrequency: 'weekly' },
+    { route: '/hausarzt-stettbach', priority: 0.9, changeFrequency: 'monthly' },
+    { route: '/check-up-fahreignung-duebendorf', priority: 0.8, changeFrequency: 'monthly' },
+    { route: '/leistungen/urologie', priority: 0.8, changeFrequency: 'monthly' },
+    { route: '/leistungen/naturmedizin', priority: 0.8, changeFrequency: 'monthly' },
+    { route: '/leistungen/herzuntersuchung', priority: 0.85, changeFrequency: 'monthly' },
+    { route: '/leistungen/lungenuntersuchungen', priority: 0.85, changeFrequency: 'monthly' },
+    { route: '/leistungen/roentgenuntersuchung', priority: 0.85, changeFrequency: 'monthly' },
+    { route: '/leistungen/labor', priority: 0.85, changeFrequency: 'monthly' },
+    { route: '/leistungen/mineralmangel', priority: 0.85, changeFrequency: 'monthly' },
+    { route: '/leistungen/check-ups', priority: 0.85, changeFrequency: 'monthly' },
+    { route: '/leistungen/ohrenspuelung', priority: 0.85, changeFrequency: 'monthly' },
+    { route: '/leistungen/weitere-untersuchungen', priority: 0.85, changeFrequency: 'monthly' },
+    { route: '/leistungen/leistungen-therapien', priority: 0.85, changeFrequency: 'monthly' },
+    { route: '/leistungen/prp-therapie', priority: 0.85, changeFrequency: 'monthly' },
+    { route: '/leistungen/hauseigene-apotheke', priority: 0.85, changeFrequency: 'monthly' },
+    { route: '/team/awad-abuawad', priority: 0.8, changeFrequency: 'monthly' },
+    { route: '/team/saskia-rodriguez', priority: 0.8, changeFrequency: 'monthly' },
+    { route: '/impressum', priority: 0.3, changeFrequency: 'yearly' },
+    { route: '/datenschutz', priority: 0.3, changeFrequency: 'yearly' },
+    { route: '/cookies', priority: 0.3, changeFrequency: 'yearly' },
+  ];
+
+  return pages.map((p) => ({
+    url: `${baseUrl}${p.route}`,
+    lastModified: lastMod,
+    changeFrequency: p.changeFrequency,
+    priority: p.priority,
+  }));
+}
