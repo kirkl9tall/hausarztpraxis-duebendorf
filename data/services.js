@@ -13,8 +13,8 @@ export const SERVICE_GROUPS = [
         "slug": "allgemeine-untersuchung",
         "title": "Allgemeine Untersuchung",
         "text": "Kontrolle von Herz, Lunge, Blutdruck, Gewicht, Vitalzeichen und Stoffwechselwerten.",
-        "img": "/images/services/allgemeine-untersuchung-stethoskop.webp",
-        "imgAlt": "Abhören mit dem Stethoskop am Rücken"
+        "img": "/images/services/untersuchung-abhoeren.webp",
+        "imgAlt": "Ärztin hört einen Patienten mit dem Stethoskop ab"
       },
       {
         "slug": "akutsprechstunde",
@@ -81,8 +81,8 @@ export const SERVICE_GROUPS = [
         "title": "Lungenfunktion (Spirometrie)",
         "text": "Abklärung von Husten, Atemnot und Asthma.",
         "href": "/leistungen/lungenuntersuchungen",
-        "img": "/images/services/lungenfunktion-spirometrie.webp",
-        "imgAlt": "Lungenfunktionstest mit Mundstück und Nasenklammer"
+        "img": "/images/services/lungen-abhoeren.webp",
+        "imgAlt": "Ärztin hört den Brustkorb eines Patienten ab"
       },
       {
         "slug": "roentgenuntersuchung",
@@ -125,8 +125,8 @@ export const SERVICE_GROUPS = [
         "slug": "rezepte-zeugnisse-berichte",
         "title": "Rezepte, Zeugnisse & Berichte",
         "text": "Rezepte, Arbeitsunfähigkeitszeugnisse, ärztliche Berichte und Verordnungen (z. B. Spitex, Physiotherapie).",
-        "img": "/images/services/rezept-notizen.webp",
-        "imgAlt": "Notizen auf einem Klemmbrett, daneben ein Stethoskop"
+        "img": "/images/services/bericht-auf-klemmbrett.webp",
+        "imgAlt": "Notizen auf einem Klemmbrett"
       },
       {
         "slug": "hauseigene-apotheke",
@@ -145,8 +145,8 @@ export const SERVICE_GROUPS = [
         "slug": "ueberweisung-koordination",
         "title": "Überweisung & Koordination",
         "text": "Wir überweisen Sie an Fachärztinnen, Fachärzte oder Spitäler, senden die Unterlagen mit und besprechen die Resultate mit Ihnen.",
-        "img": "/images/services/aerztliches-gespraech.webp",
-        "imgAlt": "Gespräch am Tisch, eine Hand liegt auf dem Unterarm"
+        "img": "/images/services/arzt-bespricht-unterlagen.webp",
+        "imgAlt": "Arzt bespricht Unterlagen mit einer Patientin"
       }
     ]
   },
@@ -158,16 +158,16 @@ export const SERVICE_GROUPS = [
         "title": "Naturmedizin & Ganzheitliche Medizin",
         "text": "Ganzheitliche Behandlungskonzepte und Naturheilverfahren.",
         "href": "/leistungen/naturmedizin",
-        "img": "/images/services/infusionen-am-staender.webp",
-        "imgAlt": "Infusionsflaschen an einem Ständer"
+        "img": "/images/services/naturheilmittel-flaeschchen.webp",
+        "imgAlt": "Glasfläschchen mit Kräutern und Blüten"
       },
       {
         "slug": "prp-therapie",
         "title": "PRP-Therapie (Eigenblut)",
         "text": "Natürliche Zellerneuerung und Gewebsregeneration aus dem eigenen Blut.",
         "href": "/leistungen/prp-therapie",
-        "img": "/images/prp-banner.webp",
-        "imgAlt": "Behandlung im Gesicht, davor Röhrchen mit Blutplasma"
+        "img": "/images/services/blutroehrchen-zentrifuge.webp",
+        "imgAlt": "Ein Blutröhrchen wird in eine Zentrifuge gestellt"
       }
     ]
   }

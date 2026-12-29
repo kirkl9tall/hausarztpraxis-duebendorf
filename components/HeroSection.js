@@ -37,7 +37,7 @@ export default function HeroSection() {
               <li key={d.short} className={`day ${d.open ? 'dayOpen' : 'dayClosed'} ${d.short === 'Sa' ? 'daySaturday' : ''}`} style={{ '--i': i }}>
                 <div className="dayWindow">
                   {d.open
-                    ? <Image src={PHOTOS[d.short]} alt="" fill priority={d.short === 'Sa'} sizes={d.short === 'Sa' ? '(max-width: 760px) 300px, 512px' : '(max-width: 760px) 160px, 280px'} />
+                    ? <Image src={PHOTOS[d.short]} alt="" fill quality={85} priority={d.short === 'Sa'} sizes={d.short === 'Sa' ? '(max-width: 760px) 300px, 512px' : '(max-width: 760px) 160px, 280px'} />
                     : <span>geschlossen</span>}
                 </div>
                 <p className="dayName">

@@ -49,11 +49,11 @@ const MOVED_IMAGES = [
   ['/images/banner.webp', '/images/aerzteteam-mit-stethoskopen.webp'],
   ['/images/team/Dr.%20Awad.webp', '/images/team/awad-abuawad.webp'],
   ['/images/team/Dr.%20Saskia.webp', '/images/team/saskia-rodriguez.webp'],
-  ['/images/services/Hauseigene%20Apotheke.webp', '/images/services/rezept-notizen.webp'],
-  ['/images/services/Naturmedizin.webp', '/images/services/infusionen-am-staender.webp'],
+  ['/images/services/Hauseigene%20Apotheke.webp', '/images/services/praxisapotheke-medikamente.webp'],
+  ['/images/services/Naturmedizin.webp', '/images/services/naturheilmittel-flaeschchen.webp'],
   ['/images/services/Labor.webp', '/images/services/labor-blutproben.webp'],
   ['/images/services/Herzuntersuchung.webp', '/images/services/ekg-elektroden.webp'],
-  ['/images/services/Lungenuntersuchungen.webp', '/images/services/lungenfunktion-spirometrie.webp'],
+  ['/images/services/Lungenuntersuchungen.webp', '/images/services/lungen-abhoeren.webp'],
 ];
 const RULES = [...MOVED, ...MOVED_IMAGES];
 

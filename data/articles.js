@@ -28,8 +28,8 @@ export const ARTICLES = [
   {
     slug: 'samstag-zum-hausarzt',
     serviceSlug: 'akutsprechstunde',
-    img: '/images/services/aerztliches-gespraech.webp',
-    imgAlt: 'Gespräch am Tisch, eine Hand liegt auf dem Unterarm',
+    img: '/images/services/arzt-bespricht-unterlagen.webp',
+    imgAlt: 'Arzt bespricht Unterlagen mit einer Patientin',
     topic: 'praxis',
     title: 'Am Samstag zum Hausarzt: So geht es in Dübendorf',
     metaTitle: 'Hausarzt am Samstag',
