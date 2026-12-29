@@ -62,7 +62,7 @@ export default function HomePage() {
           </div>
           <div className="aboutText">
             <h2>Labor, EKG und Medikamente an einem Ort</h2>
-            <p>Unsere Praxis liegt an der Leepüntstrasse 5 in Dübendorf. Blut und Urin untersuchen wir im eigenen Praxislabor, EKG und Lungenfunktionstest machen wir vor Ort.</p>
+            <p>Suchen Sie einen Arzt in Dübendorf? In unserer Arztpraxis an der Leepüntstrasse 5 betreuen wir Patientinnen und Patienten jeden Alters. Blut und Urin untersuchen wir im eigenen Praxislabor, EKG und Lungenfunktionstest machen wir vor Ort.</p>
             <p>Verordnete Medikamente erhalten Sie in der Regel direkt aus unserer Praxisapotheke. Braucht es eine Fachärztin, einen Facharzt oder ein Spital, melden wir Sie an und besprechen die Resultate mit Ihnen.</p>
             <p>Je nach Ärztin oder Arzt sprechen wir Deutsch, Englisch, Arabisch, Französisch, Spanisch und Rumänisch.</p>
             <Link href="/hausarzt-duebendorf" className="textLink">Neu in Dübendorf? So werden Sie Patientin oder Patient</Link>
