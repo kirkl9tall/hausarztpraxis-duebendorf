@@ -1,0 +1,186 @@
+/* Service names, card texts and links: the one source for the whole site.
+   The wording is approved by the practice. A service without "href" has no page of its own;
+   its full text is on /leistungen. */
+
+export const SERVICES_INTRO =
+  "Als Hausarztpraxis sind wir Ihre erste Anlaufstelle für alle Gesundheitsfragen – für Patientinnen und Patienten jeden Alters. Wir untersuchen, behandeln und begleiten Sie langfristig. Wenn eine weitere Abklärung nötig ist, überweisen wir Sie an Fachärztinnen und Fachärzte oder ins Spital und koordinieren die Behandlung.";
+
+export const SERVICE_GROUPS = [
+  {
+    "title": "Hausärztliche Sprechstunde",
+    "services": [
+      {
+        "slug": "allgemeine-untersuchung",
+        "title": "Allgemeine Untersuchung",
+        "text": "Kontrolle von Herz, Lunge, Blutdruck, Gewicht, Vitalzeichen und Stoffwechselwerten.",
+        "img": "/images/services/untersuchung-abhoeren.webp",
+        "imgAlt": "Ärztin hört einen Patienten mit dem Stethoskop ab"
+      },
+      {
+        "slug": "akutsprechstunde",
+        "title": "Akute Beschwerden & Infekte",
+        "text": "Fieber, Husten, Halsschmerzen, Harnwegsinfekt, Schmerzen oder kleine Verletzungen: Wir sehen Sie mit Termin möglichst rasch. Erstversorgung dringender Fälle in der Praxis.",
+        "href": "/leistungen/akutsprechstunde",
+        "img": "/images/services/akute-beschwerden-fieberthermometer.webp",
+        "imgAlt": "Hände halten ein Fieberthermometer und ein Taschentuch"
+      },
+      {
+        "slug": "chronische-krankheiten",
+        "title": "Chronische Krankheiten",
+        "text": "Regelmässige Kontrolle und Behandlung bekannter Krankheiten wie Bluthochdruck, Diabetes, erhöhte Blutfette, Herz-, Lungen- oder Schilddrüsenerkrankungen.",
+        "img": "/images/services/blutdruckmessung.webp",
+        "imgAlt": "Blutdruckmessung am Oberarm"
+      },
+      {
+        "slug": "leistungen-therapien",
+        "title": "Therapien & Wundversorgung",
+        "text": "Infusionen nach ärztlicher Indikation, Injektionen, Wundversorgung und Verbandswechsel.",
+        "href": "/leistungen/leistungen-therapien",
+        "img": "/images/services/wundversorgung-verband.webp",
+        "imgAlt": "Eine Hand wird mit einer Binde verbunden"
+      },
+      {
+        "slug": "ohrenspuelung",
+        "title": "Ohrenspülung",
+        "text": "Schonende Entfernung von Ohrenschmalz bei verstopftem Ohr.",
+        "href": "/leistungen/ohrenspuelung",
+        "img": "/images/services/ohrenuntersuchung-otoskop.webp",
+        "imgAlt": "Untersuchung des Ohrs mit einem Otoskop"
+      },
+      {
+        "slug": "mineralmangel",
+        "title": "Eisen- & Mineralmangel",
+        "text": "Abklärung im Praxislabor und Eiseninfusion nach ärztlicher Indikation.",
+        "href": "/leistungen/mineralmangel",
+        "img": "/images/services/eiseninfusion-tropf.webp",
+        "imgAlt": "Hand an einem Infusionsbeutel"
+      }
+    ]
+  },
+  {
+    "title": "Untersuchungen in der Praxis",
+    "services": [
+      {
+        "slug": "labor",
+        "title": "Praxislabor",
+        "text": "Blut- und Urinuntersuchungen; viele Resultate liegen noch während der Konsultation vor.",
+        "href": "/leistungen/labor",
+        "img": "/images/services/labor-blutproben.webp",
+        "imgAlt": "Blutprobe in den Händen, dahinter weitere Probenröhrchen"
+      },
+      {
+        "slug": "herzuntersuchung",
+        "title": "EKG & Herzuntersuchung",
+        "text": "Ruhe-EKG und Abklärung von Herzbeschwerden.",
+        "href": "/leistungen/herzuntersuchung",
+        "img": "/images/services/ekg-elektroden.webp",
+        "imgAlt": "EKG-Kabel auf einem EKG-Ausdruck"
+      },
+      {
+        "slug": "lungenuntersuchungen",
+        "title": "Lungenfunktion (Spirometrie)",
+        "text": "Abklärung von Husten, Atemnot und Asthma.",
+        "href": "/leistungen/lungenuntersuchungen",
+        "img": "/images/services/lungen-abhoeren.webp",
+        "imgAlt": "Ärztin hört den Brustkorb eines Patienten ab"
+      },
+      {
+        "slug": "roentgenuntersuchung",
+        "title": "Röntgen: Abklärung & Zuweisung",
+        "text": "Wir klären ab, ob ein Röntgenbild nötig ist, und melden Sie direkt bei einem Radiologie-Institut an.",
+        "href": "/leistungen/roentgenuntersuchung",
+        "img": "/images/services/roentgenbild-besprechung.webp",
+        "imgAlt": "Röntgenbild des Brustkorbs wird im Gespräch angeschaut"
+      }
+    ]
+  },
+  {
+    "title": "Vorsorge, Impfungen & Bescheinigungen",
+    "services": [
+      {
+        "slug": "check-ups",
+        "title": "Vorsorge & Check-up",
+        "text": "Vorsorgeuntersuchung nach Alter und Risiko. Nicht jeder Check-up wird von der Grundversicherung bezahlt – wir informieren Sie vorher.",
+        "href": "/leistungen/check-ups",
+        "img": "/images/services/vorsorge-gespraech.webp",
+        "imgAlt": "Ärztliches Gespräch am Tisch mit Notizen auf einem Klemmbrett"
+      },
+      {
+        "slug": "impfungen-reisemedizin",
+        "title": "Impfungen",
+        "text": "Impfberatung, Kontrolle des Impfausweises, Grippe- und Auffrischimpfungen.",
+        "href": "/leistungen/impfungen-reisemedizin",
+        "img": "/images/services/impfung-oberarm.webp",
+        "imgAlt": "Impfung in den Oberarm"
+      },
+      {
+        "slug": "verkehrsmedizin",
+        "title": "Verkehrsmedizin",
+        "text": "Verkehrsmedizinische Untersuchungen der Stufen 1 bis 3, z. B. die Kontrolle ab 75 Jahren oder für Berufschauffeure.",
+        "href": "/verkehrsmedizin",
+        "img": "/images/services/verkehrsmedizin-autofahrer.webp",
+        "imgAlt": "Person am Steuer eines Fahrzeugs"
+      },
+      {
+        "slug": "rezepte-zeugnisse-berichte",
+        "title": "Rezepte, Zeugnisse & Berichte",
+        "text": "Rezepte, Arbeitsunfähigkeitszeugnisse, ärztliche Berichte und Verordnungen (z. B. Spitex, Physiotherapie).",
+        "img": "/images/services/bericht-auf-klemmbrett.webp",
+        "imgAlt": "Notizen auf einem Klemmbrett"
+      },
+      {
+        "slug": "hauseigene-apotheke",
+        "title": "Praxisapotheke",
+        "text": "Verordnete Medikamente direkt in der Praxis beziehen.",
+        "href": "/leistungen/hauseigene-apotheke",
+        "img": "/images/services/praxisapotheke-medikamente.webp",
+        "imgAlt": "Fachperson vor einem Regal mit Medikamenten"
+      }
+    ]
+  },
+  {
+    "title": "Koordination",
+    "services": [
+      {
+        "slug": "ueberweisung-koordination",
+        "title": "Überweisung & Koordination",
+        "text": "Wir überweisen Sie an Fachärztinnen, Fachärzte oder Spitäler, senden die Unterlagen mit und besprechen die Resultate mit Ihnen.",
+        "img": "/images/services/arzt-bespricht-unterlagen.webp",
+        "imgAlt": "Arzt bespricht Unterlagen mit einer Patientin"
+      }
+    ]
+  },
+  {
+    "title": "Weitere Angebote",
+    "services": [
+      {
+        "slug": "naturmedizin",
+        "title": "Naturmedizin & Ganzheitliche Medizin",
+        "text": "Ganzheitliche Behandlungskonzepte und Naturheilverfahren.",
+        "href": "/leistungen/naturmedizin",
+        "img": "/images/services/naturheilmittel-flaeschchen.webp",
+        "imgAlt": "Glasfläschchen mit Kräutern und Blüten"
+      },
+      {
+        "slug": "prp-therapie",
+        "title": "PRP-Therapie (Eigenblut)",
+        "text": "Natürliche Zellerneuerung und Gewebsregeneration aus dem eigenen Blut.",
+        "href": "/leistungen/prp-therapie",
+        "img": "/images/services/blutroehrchen-zentrifuge.webp",
+        "imgAlt": "Ein Blutröhrchen wird in eine Zentrifuge gestellt"
+      }
+    ]
+  }
+];
+
+export const SERVICES = SERVICE_GROUPS.flatMap((group) => group.services);
+
+/* Services with a page of their own */
+export const SERVICE_PAGES = SERVICES.filter((s) => s.href);
+
+export const getService = (slug) => {
+  const service = SERVICES.find((s) => s.slug === slug);
+  if (!service) throw new Error(`Unknown service: ${slug}`);
+  return service;
+};
+export const getServices = (slugs) => slugs.map(getService);
