@@ -14,7 +14,7 @@ export default function PageHead({ back, title, text, photo, portrait = false, c
         </div>
         {photo && (
           <div className={portrait ? 'headWindow headPortrait' : 'headWindow'}>
-            <Image src={photo.src} alt={photo.alt} fill priority sizes="(max-width: 900px) 92vw, 520px" />
+            <Image src={photo.src} alt={photo.alt} fill priority sizes={portrait ? '330px' : '(max-width: 900px) 92vw, 690px'} />
           </div>
         )}
       </div>

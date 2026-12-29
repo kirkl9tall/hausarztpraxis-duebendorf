@@ -75,7 +75,7 @@ export default async function ArticlePage({ params }) {
           </div>
         </div>
       </article>
-      <section className="wrap blogAll" aria-labelledby="weiterlesen">
+      <section className="wrap blogAll related" aria-labelledby="weiterlesen">
         <h2 id="weiterlesen">Weiterlesen</h2>
         <div className="tiles">{more.map((a) => <ArticleTile key={a.slug} article={a} Heading="h3" />)}</div>
       </section>

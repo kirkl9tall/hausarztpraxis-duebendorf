@@ -46,6 +46,7 @@ body {
   font-size: 1.0625rem;
   line-height: 1.6;
   color: var(--text);
+  accent-color: var(--navy);
   background: var(--white);
   overflow-x: clip;
 }

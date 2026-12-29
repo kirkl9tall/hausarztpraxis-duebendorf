@@ -6,8 +6,9 @@
   min-height: 48px; padding: 10px 24px;
   border: 2px solid transparent; border-radius: 999px;
   font: 600 1rem/1.2 var(--f-body); text-align: center; cursor: pointer;
-  transition: background-color .2s, color .2s, border-color .2s;
+  transition: background-color .2s, color .2s, border-color .2s, transform .2s cubic-bezier(.2, .8, .2, 1);
 }
+.btn:active { transform: scale(.97); }
 .btn svg { flex: none; }
 .btnPrimary { background: var(--navy); border-color: var(--navy); color: #fff; }
 .btnPrimary:hover { background: var(--navy-dark); border-color: var(--navy-dark); }
@@ -25,25 +26,27 @@
 .cookieSettingsLink { background: none; border: 0; font: inherit; font-weight: 600; cursor: pointer; }
 
 /* Header */
-.siteHeader { position: sticky; top: 0; z-index: 100; background: #fff; border-bottom: 1px solid transparent; }
+/* The contact bar scrolls away by itself, the menu stays */
+.siteHeader { position: sticky; top: -38px; z-index: 100; background: #fff; border-bottom: 1px solid transparent; }
 .headerScrolled { border-color: var(--line); }
 .topBar { background: var(--navy); color: #fff; font-size: .875rem; }
 .topBarInner, .navInner {
   display: flex; align-items: center; justify-content: space-between; gap: 24px;
   max-width: 1680px; margin-inline: auto; padding-inline: var(--gutter);
 }
-.topBarInner { min-height: 38px; }
-.topBarLeft { display: flex; flex-wrap: wrap; gap: 2px 28px; padding-block: 6px; }
+.siteHeader:has(.topBar :focus-visible) { top: 0; }
+.topBarInner { height: 38px; }
+.topBarLeft { display: flex; flex-wrap: wrap; gap: 2px 28px; }
 .topBarItem { display: inline-flex; align-items: center; gap: 8px; }
 .topBarSocial { display: flex; gap: 4px; }
 .topBarSocial a { display: grid; place-items: center; width: 34px; height: 34px; }
 .topBarSocial a:focus-visible { outline-color: #fff; outline-offset: -3px; }
-.headerScrolled .topBar { display: none; }
 .navInner { min-height: 76px; }
 .navLogoImg { display: block; width: 236px; height: auto; margin-left: -18px; }
 .navLinks { display: flex; align-items: center; gap: clamp(14px, 1.8vw, 30px); }
 .navLink { padding: 10px 0; font-weight: 550; color: var(--navy); border-bottom: 2px solid transparent; }
 .navLink:hover { border-color: var(--sky-deep); }
+.navLink[aria-current] { border-color: var(--navy); }
 .btnNav { min-height: 44px; }
 .mobileMenuBtn { display: none; width: 48px; height: 48px; border: 0; background: none; color: var(--navy); cursor: pointer; }
 .mobileMenu {
@@ -51,6 +54,7 @@
   max-height: calc(100dvh - 76px); overflow: auto; background: #fff; border-bottom: 1px solid var(--line);
 }
 .mobileMenuItem { padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 1.2rem; font-weight: 600; color: var(--navy); }
+.mobileMenuItem[aria-current] { text-decoration: underline; text-decoration-color: var(--sky-deep); text-decoration-thickness: 3px; text-underline-offset: 7px; }
 .mobileMenuHours { padding: 18px 0; color: var(--text-light); }
 
 /* Today: the green dot of the logo */
@@ -223,7 +227,8 @@
 }
 
 @media (max-width: 1080px) {
-  .navLinks { display: none; }
+  .topBar, .navLinks { display: none; }
+  .siteHeader { top: 0; }
   .mobileMenuBtn { display: grid; place-items: center; }
 }
 
@@ -234,7 +239,6 @@
 }
 
 @media (max-width: 760px) {
-  .topBar { display: none; }
   .navInner { min-height: 66px; }
   .navLogoImg { width: 206px; }
   .stickyMobileCTA { position: fixed; inset: auto 0 0; z-index: 90; display: grid; grid-template-columns: 1fr 1fr; background: #fff; border-top: 1px solid var(--line); padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); gap: 8px; }

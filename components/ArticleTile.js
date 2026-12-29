@@ -14,7 +14,7 @@ export default function ArticleTile({ article, lead = false, Heading = 'h2' }) {
   return (
     <article className={lead ? 'tile tileLead' : 'tile'} data-topic={article.topic}>
       <div className="tilePhoto">
-        <Image src={img} alt={imgAlt} fill priority={lead} loading={lead ? undefined : 'lazy'} sizes={lead ? '(max-width: 800px) 92vw, 620px' : '(max-width: 640px) 92vw, 400px'} />
+        <Image src={img} alt={imgAlt} fill priority={lead} loading={lead ? undefined : 'lazy'} sizes={lead ? '(max-width: 800px) 92vw, 620px' : '(max-width: 640px) 230px, 400px'} />
       </div>
       <div className="tileText">
         <Heading><Link href={`/ratgeber/${article.slug}`}>{article.title}</Link></Heading>

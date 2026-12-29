@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { SITE, NAV_LINKS } from '@/data/siteData';
 import {
   ClockIcon, MapPinIcon, MenuIcon, CloseIcon,
@@ -10,6 +11,13 @@ import {
 
 /* Contact bar and menu, the same on every page */
 export default function SiteHeader() {
+  const path = usePathname();
+  /* The menu entry of the page that is open. Verkehrsmedizin is a service with a short address. */
+  const current = (href) => {
+    if (path === href) return 'page';
+    if (path.startsWith(`${href}/`) || (href === '/leistungen' && path === '/verkehrsmedizin')) return 'true';
+    return undefined;
+  };
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const menuBtnRef = useRef(null);
@@ -58,7 +66,7 @@ export default function SiteHeader() {
           </Link>
           <div className="navLinks">
             {NAV_LINKS.map((l) => (
-              <Link key={l.href} href={l.href} className="navLink">{l.label}</Link>
+              <Link key={l.href} href={l.href} className="navLink" aria-current={current(l.href)}>{l.label}</Link>
             ))}
             <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer" className="btn btnPrimary btnNav">Termin buchen</a>
           </div>
@@ -77,7 +85,7 @@ export default function SiteHeader() {
         {menuOpen && (
           <div id="mobile-menu" className="mobileMenu">
             {NAV_LINKS.map((l) => (
-              <Link key={l.href} href={l.href} className="mobileMenuItem" onClick={closeMenu}>{l.label}</Link>
+              <Link key={l.href} href={l.href} className="mobileMenuItem" aria-current={current(l.href)} onClick={closeMenu}>{l.label}</Link>
             ))}
             <p className="mobileMenuHours">{SITE.hoursFull}</p>
             <a href={SITE.bookingUrl} target="_blank" rel="noopener noreferrer" className="btn btnPrimary btnFull">Termin buchen</a>

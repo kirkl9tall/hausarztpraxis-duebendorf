@@ -120,8 +120,10 @@ export default function CookieConsent() {
       <div className="cookieBannerInner">
         <div>
           <p id="cookie-banner-title" className="cookieBannerTitle">Dürfen wir Google Analytics verwenden?</p>
+          {/* Short paragraphs: one long one was the largest thing on a phone and counted as the slowest */}
+          <p>Damit messen wir, wie unsere Website genutzt wird. Google Analytics wird erst geladen, wenn Sie zustimmen.</p>
           <p>
-            Damit messen wir, wie unsere Website genutzt wird. Google Analytics wird erst geladen, wenn Sie zustimmen. Ihre Wahl können Sie jederzeit unter «Cookie-Einstellungen» ändern. Mehr dazu:{' '}
+            Ihre Wahl können Sie jederzeit unter «Cookie-Einstellungen» ändern. Mehr dazu:{' '}
             <Link href="/cookies">Cookie-Richtlinie</Link> und <Link href="/datenschutz">Datenschutzerklärung</Link>.
           </p>
           {choice && <p>Ihre aktuelle Wahl: {choice === 'accepted' ? 'akzeptiert' : 'abgelehnt'}</p>}

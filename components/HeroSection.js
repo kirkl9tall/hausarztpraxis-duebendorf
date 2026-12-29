@@ -4,12 +4,12 @@ import { SITE, WEEK } from '@/data/siteData';
 import { PhoneIcon, CalendarIcon } from '@/components/Icons';
 import Today from '@/components/Today';
 
-/* One photo for each open day */
+/* One photo for each open day, already cut to the tall shape of the windows */
 const PHOTOS = {
-  Mo: '/images/services/wundversorgung-verband.webp',
-  Di: '/images/services/labor-blutproben.webp',
-  Do: '/images/services/eiseninfusion-tropf.webp',
-  Sa: '/images/aerzteteam-mit-stethoskopen.webp',
+  Mo: '/images/woche/montag-verband.webp',
+  Di: '/images/woche/dienstag-blutprobe.webp',
+  Do: '/images/woche/donnerstag-infusion.webp',
+  Sa: '/images/woche/samstag-stethoskop.webp',
 };
 
 /* The week of the practice as a row of windows: open days show a room behind the glass,
@@ -37,7 +37,7 @@ export default function HeroSection() {
               <li key={d.short} className={`day ${d.open ? 'dayOpen' : 'dayClosed'} ${d.short === 'Sa' ? 'daySaturday' : ''}`} style={{ '--i': i }}>
                 <div className="dayWindow">
                   {d.open
-                    ? <Image src={PHOTOS[d.short]} alt="" fill priority={d.short === 'Sa'} sizes={d.short === 'Sa' ? '(max-width: 900px) 30vw, 340px' : '(max-width: 900px) 40vw, 420px'} />
+                    ? <Image src={PHOTOS[d.short]} alt="" fill priority={d.short === 'Sa'} sizes={d.short === 'Sa' ? '(max-width: 760px) 300px, 512px' : '(max-width: 760px) 160px, 280px'} />
                     : <span>geschlossen</span>}
                 </div>
                 <p className="dayName">
