@@ -11,14 +11,15 @@ import DoctorLinks from '@/components/DoctorLinks';
 import { ServiceRail, ServicePager } from '@/components/ServiceNav';
 import BookingBox from '@/components/BookingBox';
 
-/* These pages show no doctors */
-const WITHOUT_DOCTORS = ['verkehrsmedizin'];
+/* Services done by one doctor only. All other services are done by both. */
+const ONLY = { verkehrsmedizin: ['awad-abuawad'] };
 
 /* One layout for every service page, also for /verkehrsmedizin */
 export default function ServicePage({ slug }) {
   const service = getService(slug);
   const { h1, sections, faqs, relatedSlugs, metaDesc } = SERVICE_TEXTS[slug];
   const articles = articlesFor(slug);
+  const doctors = ONLY[slug] ? TEAM.filter((d) => ONLY[slug].includes(d.slug)) : TEAM;
 
   const serviceSchema = {
     '@context': 'https://schema.org',
@@ -61,12 +62,10 @@ export default function ServicePage({ slug }) {
           </section>
         )}
 
-        {!WITHOUT_DOCTORS.includes(slug) && (
-          <section className="block">
-            <h2>Ihre Ärzte</h2>
-            <DoctorLinks doctors={TEAM} />
-          </section>
-        )}
+        <section className="block">
+          <h2>{doctors.length > 1 ? 'Ihre Ärzte' : 'Ihr Arzt'}</h2>
+          <DoctorLinks doctors={doctors} />
+        </section>
 
         <BookingBox />
 

@@ -14,7 +14,8 @@ export const TEAM = [
       "akutsprechstunde",
       "chronische-krankheiten",
       "check-ups",
-      "labor"
+      "labor",
+      "verkehrsmedizin"
     ]
   },
   {
