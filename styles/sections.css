@@ -221,6 +221,16 @@
 .contact dt { font-weight: 650; color: var(--navy); }
 .contact dd a { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--sky-deep); text-decoration-thickness: 2px; overflow-wrap: anywhere; }
 
+/* Text and week side by side: "Hausarztpraxis" must fit in the text column */
+@media (min-width: 1001px) {
+  .hero h1 { font-size: min(4.6vw, 4.4rem); }
+}
+/* Narrow windows: short day names, the full name stays for screen readers */
+@media (min-width: 1001px) and (max-width: 1240px) {
+  .dayOpen .dayLong { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .dayOpen .dayShort { display: inline; }
+}
+
 @media (max-width: 1000px) {
   .heroInner, .about .wrap, .team .wrap, .contact .wrap, .blogTop { grid-template-columns: minmax(0, 1fr); }
   .weekDays { height: clamp(290px, 44vh, 460px); }

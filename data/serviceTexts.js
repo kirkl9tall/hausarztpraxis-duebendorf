@@ -52,8 +52,8 @@ export const SERVICE_TEXTS = {
         "a": "Bei akuten Beschwerden suchen wir einen Termin so rasch wie möglich, wenn möglich am selben Tag. Rufen Sie uns unter 044 820 10 20 an oder buchen Sie online einen Akuttermin."
       },
       {
-        "q": "Kann ich ohne Termin vorbeikommen?",
-        "a": "Nein, wir arbeiten nur mit Termin. So können wir akute Fälle rasch einplanen und die Wartezeiten kurz halten."
+        "q": "Arzt ohne Termin in Dübendorf?",
+        "a": "Wir arbeiten nur mit Termin. Bei akuten Beschwerden suchen wir einen Termin so rasch wie möglich, wenn möglich am selben Tag. Rufen Sie uns unter 044 820 10 20 an oder buchen Sie online."
       },
       {
         "q": "Was mache ich, wenn die Praxis geschlossen ist?",
