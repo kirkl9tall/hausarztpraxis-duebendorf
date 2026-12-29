@@ -57,7 +57,7 @@ export default function HomePage() {
       <section id="about" className="about">
         <div className="wrap">
           <div className="aboutPhoto">
-            <Image src="/images/praxis/wartezimmer.webp" alt="Wartezimmer der Hausarztpraxis Dübendorf" fill loading="lazy" sizes="(max-width: 900px) 92vw, 560px" />
+            <Image src="/images/praxis/aerztin-im-gespraech-mit-patient.webp" alt="Ärztin bespricht Unterlagen mit einem Patienten am Tisch" fill loading="lazy" sizes="(max-width: 1000px) 92vw, 840px" />
           </div>
           <div className="aboutText">
             <h2>Labor, EKG und Medikamente an einem Ort</h2>

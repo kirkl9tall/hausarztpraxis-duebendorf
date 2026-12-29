@@ -166,7 +166,7 @@
 .footerLogoImg { display: block; width: 220px; height: auto; }
 .footerText { max-width: 30ch; margin-bottom: 20px; }
 .footerPartnerLabel { margin-bottom: 8px; font-size: .95rem; }
-.footerPartnerLogo { display: inline-block; padding: 8px; border-radius: 10px; background: #fff; }
+.footerPartnerLogo { display: inline-block; border-radius: 10px; }
 .footerPartnerLogo img { display: block; }
 .footerTitle { margin-bottom: 14px; font-size: 1.05rem; letter-spacing: 0; color: #fff; }
 .footerGroupBtn { display: none; }

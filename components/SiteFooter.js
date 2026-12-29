@@ -22,7 +22,7 @@ export default function SiteFooter() {
             <p className="footerText">Ihre Hausarztpraxis in Dübendorf, auch samstags mit Termin.</p>
             <p className="footerPartnerLabel">Partner</p>
             <a href="https://www.laborteam.ch" target="_blank" rel="noopener noreferrer" className="footerPartnerLogo" aria-label="Partner: Labor Team">
-              <Image src="/images/labor-team.webp" alt="" width={75} height={50} />
+              <Image src="/images/labor-team.webp" alt="" width={96} height={86} />
             </a>
           </div>
 
