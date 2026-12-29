@@ -125,7 +125,7 @@ export const SERVICE_GROUPS = [
         "slug": "rezepte-zeugnisse-berichte",
         "title": "Rezepte, Zeugnisse & Berichte",
         "text": "Rezepte, Arbeitsunfähigkeitszeugnisse, ärztliche Berichte und Verordnungen (z. B. Spitex, Physiotherapie).",
-        "img": "/images/services/Hauseigene Apotheke.webp",
+        "img": "/images/services/rezept-notizen.webp",
         "imgAlt": "Notizen auf einem Klemmbrett, daneben ein Stethoskop"
       },
       {
@@ -158,7 +158,7 @@ export const SERVICE_GROUPS = [
         "title": "Naturmedizin & Ganzheitliche Medizin",
         "text": "Ganzheitliche Behandlungskonzepte und Naturheilverfahren.",
         "href": "/leistungen/naturmedizin",
-        "img": "/images/services/Naturmedizin.webp",
+        "img": "/images/services/infusionen-am-staender.webp",
         "imgAlt": "Infusionsflaschen an einem Ständer"
       },
       {

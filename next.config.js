@@ -43,6 +43,20 @@ const MOVED = [
   ['/:slug(about|about-us|ueber-uns|galerie|gallery-item|Galerienartikel-Typ)/:rest*', '/#about'],
 ];
 
+/* Photos that got a new name */
+const MOVED_IMAGES = [
+  ['/banner.webp', '/images/aerzteteam-mit-stethoskopen.webp'],
+  ['/images/banner.webp', '/images/aerzteteam-mit-stethoskopen.webp'],
+  ['/images/team/Dr.%20Awad.webp', '/images/team/awad-abuawad.webp'],
+  ['/images/team/Dr.%20Saskia.webp', '/images/team/saskia-rodriguez.webp'],
+  ['/images/services/Hauseigene%20Apotheke.webp', '/images/services/rezept-notizen.webp'],
+  ['/images/services/Naturmedizin.webp', '/images/services/infusionen-am-staender.webp'],
+  ['/images/services/Labor.webp', '/images/services/labor-blutproben.webp'],
+  ['/images/services/Herzuntersuchung.webp', '/images/services/ekg-elektroden.webp'],
+  ['/images/services/Lungenuntersuchungen.webp', '/images/services/lungenfunktion-spirometrie.webp'],
+];
+const RULES = [...MOVED, ...MOVED_IMAGES];
+
 const HOST = 'https://hausarztpraxis-duebendorf.ch';
 const WWW = [{ type: 'host', value: 'www.hausarztpraxis-duebendorf.ch' }];
 
@@ -83,9 +97,9 @@ const nextConfig = {
   },
   async redirects() {
     return [
-      ...MOVED.map(([source, to]) => ({ source, has: WWW, destination: `${HOST}${to}`, permanent: true })),
+      ...RULES.map(([source, to]) => ({ source, has: WWW, destination: `${HOST}${to}`, permanent: true })),
       { source: '/:path*', has: WWW, destination: `${HOST}/:path*`, permanent: true },
-      ...MOVED.map(([source, destination]) => ({ source, destination, permanent: true })),
+      ...RULES.map(([source, destination]) => ({ source, destination, permanent: true })),
     ];
   },
 };
