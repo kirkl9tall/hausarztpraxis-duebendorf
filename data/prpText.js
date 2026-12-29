@@ -3,8 +3,8 @@ export const PRP_TEXT = {
   slug: "prp-therapie",
   title: "PRP-Eigenbluttherapie",
   h1: "PRP-Eigenbluttherapie in Dübendorf",
-  metaTitle: "PRP-Therapie Dübendorf | Eigenblut gegen Haarausfall & Arthrose",
-  metaDesc: "PRP-Eigenbluttherapie in Dübendorf (Leepüntstrasse 5): 100% biologische Zellregeneration bei Haarausfall, Vampir-Lifting & Gelenkschmerzen. Jetzt Termin anfragen!",
+  metaTitle: "PRP-Therapie Dübendorf: Eigenblut, Haarausfall & Arthrose",
+  metaDesc: "PRP-Eigenbluttherapie in Dübendorf, Leepüntstrasse 5: Behandlung mit Eigenblut bei Haarausfall und Gelenkschmerzen, Vampir-Lifting. Jetzt Termin anfragen.",
   intro: "Die regenerative Kraft Ihres eigenen Körpers nutzen: Die PRP-Therapie (Platelet-Rich Plasma / plättchenreiches Plasma) ist eine hochmoderne, vollkommen biologische Behandlungsmethode zur natürlichen Zellerneuerung und Geweberegeneration. In der Hausarztpraxis Dübendorf setzen wir konzentrierte körpereigene Wachstumsfaktoren erfolgreich bei Haarausfall, zur Hautverjüngung (Vampir-Lifting) sowie bei schmerzhaften Gelenk- und Sehnenbeschwerden ein.",
   whenNeededTitle: "Für welche Anwendungsbereiche eignet sich die PRP-Therapie?",
   whenNeededParagraphs: [
@@ -46,7 +46,7 @@ export const PRP_TEXT = {
     }
   ],
   images: [
-    { src: "/images/prp-banner.webp", alt: "PRP-Eigenbluttherapie in der Hausarztpraxis Dübendorf" },
+    { src: "/images/services/blutroehrchen-zentrifuge.webp", alt: "Ein Blutröhrchen wird in eine Zentrifuge gestellt" },
     { src: "/images/praxis/wartezimmer.webp", alt: "Hausarztpraxis Dübendorf Leepüntstrasse 5" }
   ],
   relatedSlugs: ["naturmedizin", "leistungen-therapien", "labor", "mineralmangel"]
