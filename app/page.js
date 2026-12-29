@@ -12,6 +12,7 @@ import HeroSection from '@/components/HeroSection';
 import ServiceIndex from '@/components/ServiceIndex';
 import ArticleTile from '@/components/ArticleTile';
 import LongevityIsland from '@/components/LongevityIsland';
+import FaqList from '@/components/FaqList';
 import MapEmbed from '@/components/MapEmbed';
 import WeekStrip from '@/components/WeekStrip';
 import { PhoneIcon, CalendarIcon, ArrowRightIcon, StarIcon } from '@/components/Icons';
@@ -128,9 +129,7 @@ export default function HomePage() {
       <section id="faq" className="faq" aria-labelledby="faq-title">
         <div className="wrap">
           <div className="sectionHead"><h2 id="faq-title">Häufige Fragen</h2></div>
-          <div className="faqGrid">
-            {HOME_FAQ.map((f) => <div key={f.q}><h3>{f.q}</h3><p>{f.a}</p></div>)}
-          </div>
+          <FaqList items={HOME_FAQ} />
           <div className="btnRow">
             <a href={SITE.bookingUrl} {...newTab} className="btn btnPrimary"><CalendarIcon /> Termin buchen</a>
             <a href={`tel:${SITE.phoneTel}`} className="btn btnOutline"><PhoneIcon /> {SITE.phone}</a>
