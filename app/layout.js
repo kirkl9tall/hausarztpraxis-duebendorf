@@ -17,6 +17,14 @@ export const metadata = {
   metadataBase: new URL(SITE.url),
   title: SITE.name,
   twitter: { card: 'summary_large_image' },
+  // The files are in public/. Keep them out of app/: the same name in both places answers with an error.
+  icons: {
+    icon: [
+      { url: '/favicon.ico?v=hpd', sizes: '48x48', type: 'image/x-icon' },
+      { url: '/icon.png?v=hpd', sizes: '192x192', type: 'image/png' },
+    ],
+    apple: [{ url: '/apple-icon.png?v=hpd', sizes: '192x192', type: 'image/png' }],
+  },
   robots: {
     index: true,
     follow: true,
