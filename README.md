@@ -1,6 +1,6 @@
-# Hausarztpraxis Duebendorf – Next.js Website
+# Hausarztpraxis Dübendorf – Next.js Website
 
-Moderner Webauftritt für die Hausarztpraxis Duebendorf.
+Moderner Webauftritt für die Hausarztpraxis Dübendorf.
 
 ## Quick Start
 
@@ -22,53 +22,14 @@ npm run build
 npm start
 ```
 
-## Project Structure
+## Where things are
 
-```
-hausarztpraxis/
-├── app/
-│   ├── layout.js          # Root layout + metadata/SEO
-│   ├── page.js            # Homepage (all sections)
-│   ├── datenschutz/       # Datenschutzerklärung
-│   └── impressum/         # Impressum
-├── components/
-│   ├── FadeIn.js          # Scroll animation wrapper
-│   ├── Icons.js           # All SVG icon components
-│   ├── MedicalHero.js     # Hero radial tree component
-│   └── ServiceModal.js    # Leistungen detail popup
-├── data/
-│   └── siteData.js        # All site content, services, team
-├── public/
-│   └── images/            # Local images
-├── styles/
-│   ├── globals.css        # CSS variables, fonts, animations
-│   └── components.css     # All component styles
-├── next.config.js         # Next.js config
-├── package.json
-└── README.md
-```
-
-## Customization
-
-### Content
-Edit `data/siteData.js` to change:
-- Contact info (phone, email, address, hours)
-- Services list (title, description, images)
-- Team members
-- Navigation links
-- Footer partners
-- Naturmedizin & Longevity treatments
-
-### Styles
-Edit `styles/` files:
-- `globals.css` — CSS variables (colors, fonts)
-- `components.css` — Component-specific styles
-
-### Images
-Local images are stored in `public/images/`.
-- Service images: `public/images/services/`
-- Team photos: `public/images/team/`
-- Praxis photos: `public/images/praxis/`
+- `data/`: all texts and facts, one file per topic (`siteData.js` contact and hours, `services.js`
+  and `serviceTexts.js` services, `homeFaq.js`, `team.js`, `articles.js` Ratgeber and news)
+- `app/`: one folder per address
+- `components/`: shared parts
+- `styles/`: `globals.css` colours and type, `components.css` shared parts, `sections.css` homepage and Ratgeber
+- `next.config.js`, `middleware.js`: old addresses, security headers
 
 ## Deployment (IONOS/Plesk)
 
@@ -95,11 +56,11 @@ location / {
 ```
 
 ## Tech Stack
-- **Next.js 14** (App Router)
+- **Next.js 15** (App Router)
 - **React 18**
-- **DM Serif Display** + **Inter** fonts
+- **Schibsted Grotesk** (served from our own domain)
 - **Pure CSS** (no Tailwind, no UI library)
-- **Swiss Clinical Blue palette** (#15366C / #3CA1DE)
+- Colours of the logo: sky blue, navy and a green dot
 
 ---
 Designed by **Jerumed Nexus GmbH**

@@ -1,217 +1,73 @@
- /* ══════════════════════════════════════════════
-   Hausarztpraxis Duebendorf – Site Data
+/* ══════════════════════════════════════════════
+   Practice details, menu and partners: the one source for the whole site
    ══════════════════════════════════════════════ */
 
+const HOURS = 'Mo, Di, Do, Sa 09:00–13:00 und 14:00–18:00';
+const CLOSED = 'Mi, Fr, So geschlossen';
+const HOURS_NOTE = 'Sprechstunde nur mit Termin';
+
 export const SITE = {
-  name: "Hausarztpraxis Dübendorf",
-  shortName: "Hausarztpraxis Dübendorf",
-  bookingUrl: "https://app.arzt-direkt.de/hausarztpraxis-zuerich/booking",
-  phone: "044 820 10 20",
-  phoneTel: "+41448201020",
-  email: "praxis-duebendorf@hin.ch",
-  emailOrder: "praxis-duebendorf@hin.ch",
-  address: "Leepüntstrasse 5, 8600 Dübendorf",
-  addressStreet: "Leepüntstrasse 5",
-  addressCity: "8600 Dübendorf",
-  hours: "Mo, Di, Do, Sa: 09:00–13:00 & 14:00–18:00 | Mi, Fr, So: geschlossen",
-  facebook: "https://www.facebook.com/people/Praxen-Jerumed/61561645107988/",
-  instagram: "https://www.instagram.com/praxenjerumed/",
-  mapEmbed: "https://maps.google.com/maps?q=Leepüntstrasse+5+8600+Dübendorf&t=&z=15&ie=UTF8&iwloc=&output=embed",
-  mapsLink: "https://maps.google.com/?q=Leepüntstrasse+5+8600+Dübendorf",
-  logoUrl: "/images/logo.webp",
-  praxisPhotos: [
-    {
-      src: "/images/praxis/Warte-Raum.webp",
-      srcSet: "/images/praxis/Warte-Raum-240w.webp 240w, /images/praxis/Warte-Raum-360w.webp 360w, /images/praxis/Warte-Raum-480w.webp 480w, /images/praxis/Warte-Raum-640w.webp 640w, /images/praxis/Warte-Raum-720w.webp 720w, /images/praxis/Warte-Raum-960w.webp 960w, /images/praxis/Warte-Raum-1280w.webp 1280w, /images/praxis/Warte-Raum.webp 1334w",
-      alt: "Hausarztpraxis Dübendorf - Wartezimmer der Praxis",
-    },
-  ],
+  name: 'Hausarztpraxis Dübendorf',
+  url: 'https://hausarztpraxis-duebendorf.ch',
+  bookingUrl: 'https://app.arzt-direkt.de/hausarztpraxis-zuerich/booking',
+  phone: '044 820 10 20',
+  phoneTel: '+41448201020',
+  email: 'praxis-duebendorf@hin.ch',
+  address: 'Leepüntstrasse 5, 8600 Dübendorf',
+  addressStreet: 'Leepüntstrasse 5',
+  addressCity: '8600 Dübendorf',
+  hours: HOURS,
+  closed: CLOSED,
+  hoursNote: HOURS_NOTE,
+  hoursFull: `${HOURS} · ${CLOSED} · ${HOURS_NOTE}`,
+  facebook: 'https://www.facebook.com/people/Praxen-Jerumed/61561645107988/',
+  instagram: 'https://www.instagram.com/praxenjerumed/',
+  googleBusiness: 'https://g.page/r/CdnpPlaLy_cNEBM/review',
+  mapEmbed: 'https://maps.google.com/maps?q=Leep%C3%BCntstrasse%205%2C%208600%20D%C3%BCbendorf&z=16&ie=UTF8&output=embed',
+  mapsLink: 'https://www.google.com/maps/search/?api=1&query=Leep%C3%BCntstrasse%205%2C%208600%20D%C3%BCbendorf',
+  logoUrl: '/images/logo.webp',
 };
 
-export const SERVICES = [
-  {
-    slug: "herzuntersuchung",
-    title: "Herzuntersuchung",
-    img: "/images/services/Herzuntersuchung.webp",
-    srcSet: "/images/services/Herzuntersuchung-240w.webp 240w, /images/services/Herzuntersuchung-360w.webp 360w, /images/services/Herzuntersuchung-480w.webp 480w, /images/services/Herzuntersuchung.webp 800w",
-    short: "Präzise kardiologische Abklärung mittels EKG.",
-    full: "Präzise Herzdiagnostik dank modernster EKG-Technologie für Ihre Sicherheit. Wir bieten sowohl Ruhe- als auch Langzeit-EKGs an, um mögliche Rhythmusstörungen oder kardiale Probleme frühzeitig zu identifizieren. Falls nötig, koordinieren wir die Weiterbehandlung mit erfahrenen Kardiologen in der Nähe.",
-  },
-  {
-    slug: "lungenuntersuchungen",
-    title: "Lungenuntersuchungen",
-    img: "/images/services/Lungenuntersuchungen.webp",
-    srcSet: "/images/services/Lungenuntersuchungen-240w.webp 240w, /images/services/Lungenuntersuchungen-360w.webp 360w, /images/services/Lungenuntersuchungen-480w.webp 480w, /images/services/Lungenuntersuchungen.webp 800w",
-    short: "Umfassende Atemwegsdiagnostik und Spirometrie.",
-    full: "Detaillierte Abklärung Ihrer Atemwege durch professionelle Spirometrie und Lungenfunktionstests. Egal ob Verdacht auf Asthma, COPD oder andere Atembeschwerden – wir gehen der Ursache auf den Grund. Unsere modernen Geräte liefern rasche und aussagekräftige Messergebnisse direkt vor Ort.",
-  },
-  {
-    slug: "roentgenuntersuchung",
-    title: "Röntgenuntersuchung",
-    img: "/images/services/Röntgenuntersuchung.webp",
-    srcSet: "/images/services/Röntgenuntersuchung-240w.webp 240w, /images/services/Röntgenuntersuchung-360w.webp 360w, /images/services/Röntgenuntersuchung-480w.webp 480w, /images/services/Röntgenuntersuchung.webp 800w",
-    short: "Hausärztliche Abklärung & Zuweisung zur Radiologie.",
-    full: "Sorgfältige klinische Erstabklärung bei akuten Schmerzen, Traumata oder Verdacht auf Frakturen an der Leepüntstrasse 5. Notwendige Röntgen- und Bildgebungsuntersuchungen koordinieren wir zeitnah mit spezialisierten radiologischen Partnerinstituten in direkter Praxisnähe.",
-  },
-  {
-    slug: "ohrenspuelung",
-    title: "Ohrenspülung",
-    img: "/images/services/Ohrenspülung.webp",
-    srcSet: "/images/services/Ohrenspülung-240w.webp 240w, /images/services/Ohrenspülung-360w.webp 360w, /images/services/Ohrenspülung-480w.webp 480w, /images/services/Ohrenspülung.webp 800w",
-    short: "Sanfte und professionelle Gehörgangreinigung.",
-    full: "Fachgerechte Reinigung und Spülung der Gehörgänge für ein optimales Hörerlebnis und mehr Wohlbefinden. Überschüssiges Ohrenschmalz (Cerumen) kann das Gehör beeinträchtigen und unangenehmes Druckgefühl verursachen. Wir beseitigen solche Blockaden sanft und sicher, damit Sie umgehend wieder klar hören.",
-  },
-  {
-    slug: "check-ups",
-    title: "Verkehrsmedizin (Stufen 1–3) & Check-ups",
-    dedicatedUrl: "/verkehrsmedizin",
-    img: "/images/services/Fahreignungsabklärung.webp",
-    srcSet: "/images/services/Fahreignungsabklärung-240w.webp 240w, /images/services/Fahreignungsabklärung-360w.webp 360w, /images/services/Fahreignungsabklärung-480w.webp 480w, /images/services/Fahreignungsabklärung.webp 800w",
-    short: "Individuelle Vorsorgeuntersuchungen und verkehrsmedizinische Fahreignung (Stufen 1–3).",
-    full: "Ihre Gesundheit und Mobilität im Blick: Wir führen gründliche medizinische Vorsorgeuntersuchungen durch und bieten behördlich anerkannte verkehrsmedizinische Fahreignungsabklärungen der Stufen 1, 2 und 3 an – kompetent durchgeführt durch Dipl. Arzt Awad Abuawad und Frau Dr. med. (RO) Saskia Rodriguez.",
-  },
-  {
-    slug: "mineralmangel",
-    title: "Mineral- & Eisenmangel",
-    img: "/images/services/Eisenmangel.webp",
-    srcSet: "/images/services/Eisenmangel-240w.webp 240w, /images/services/Eisenmangel-360w.webp 360w, /images/services/Eisenmangel-480w.webp 480w, /images/services/Eisenmangel-640w.webp 640w, /images/services/Eisenmangel.webp 800w",
-    short: "Effiziente Infusionstherapien bei Eisen- und Nährstoffdefiziten.",
-    full: "Gezielte Hilfe bei andauernder Müdigkeit und Erschöpfung durch Eisen- oder Nährstoffmangel. Fehlende essenzielle Mineralien beeinträchtigen oft massiv die Leistungsfähigkeit und Lebensqualität. Wir bieten Ihnen individuell abgestimmte, intravenöse Infusionstherapien für eine schnelle und nachhaltige Regeneration.",
-  },
-  {
-    slug: "labor",
-    title: "Labor",
-    img: "/images/services/Labor.webp",
-    srcSet: "/images/services/Labor-240w.webp 240w, /images/services/Labor-360w.webp 360w, /images/services/Labor-480w.webp 480w, /images/services/Labor.webp 800w",
-    short: "In-House Labor für umgehende Blut- und Stoffwechselanalysen.",
-    full: "Schnelle und präzise Analytik dank unserer hochmodernen, internen Laboreinrichtung. Wir werten ein grosses Spektrum an Parametern aus – vom einfachen Blutbild über Entzündungswerte bis hin zu Schilddrüsen- und Stoffwechselfunktionen. Viele Resultate erhalten Sie bereits nach wenigen Minuten, was eine sofortige Behandlungsplanung ermöglicht.",
-  },
-  {
-    slug: "leistungen-therapien",
-    title: "Leistungen und Therapien",
-    img: "/images/services/Leistungen und Therapien.webp",
-    srcSet: "/images/services/Leistungen und Therapien-240w.webp 240w, /images/services/Leistungen und Therapien-360w.webp 360w, /images/services/Leistungen und Therapien-480w.webp 480w, /images/services/Leistungen und Therapien-640w.webp 640w, /images/services/Leistungen und Therapien.webp 800w",
-    short: "Massgeschneiderte Therapiepläne und präventive Gesundheitsangebote.",
-    full: "Profitieren Sie von einem breit gefächerten Spektrum an medizinischen Angeboten, darunter reisemedizinische Beratung, Impfungen, spezifische Infusionstherapien, Wundbehandlungen und kleinere chirurgische Eingriffe. Wir entwerfen massgeschneiderte Therapiekonzepte für Sie und arbeiten bei Bedarf eng mit regionalen Fachärzten und Kliniken zusammen.",
-  },
-  {
-    slug: "weitere-untersuchungen",
-    title: "Weitere Untersuchungen",
-    img: "/images/services/Weitere Untersuchungen.webp",
-    srcSet: "/images/services/Weitere Untersuchungen-240w.webp 240w, /images/services/Weitere Untersuchungen-360w.webp 360w, /images/services/Weitere Untersuchungen-480w.webp 480w, /images/services/Weitere Untersuchungen-640w.webp 640w, /images/services/Weitere Untersuchungen.webp 800w",
-    short: "Ergänzende diagnostische Massnahmen für Ihre Gesundheit.",
-    full: "Eine Vielzahl an ergänzenden diagnostischen und therapeutischen Massnahmen für Ihr ganzheitliches Wohlbefinden. Zusätzlich zur hausärztlichen Grundversorgung offerieren wir Ihnen spezifische Vorsorge-Checks, individuelle Impfberatungen, kleinchirurgische Behandlungen sowie ein professionelles Wundmanagement.",
-  },
-  {
-    slug: "urologie",
-    title: "Urologie",
-    img: "/images/services/Urologie.webp",
-    srcSet: "/images/services/Urologie-240w.webp 240w, /images/services/Urologie-360w.webp 360w, /images/services/Urologie-480w.webp 480w, /images/services/Urologie.webp 800w",
-    short: "Kompetente Abklärung von Erkrankungen der Nieren und Harnwege.",
-    full: "Hausärztliche Abklärung und Behandlung bei Beschwerden der Nieren und Harnwege. Von Blasenentzündungen über wiederkehrende Infektionen bis hin zu ersten Abklärungen bei Prostata- und Nierenbeschwerden – mit praxiseigenem Labor sorgen wir für schnelle Klärung. Bei Bedarf überweisen wir gezielt an spezialisierte Urologen im Kanton Zürich.",
-  },
-  {
-    slug: "prp-therapie",
-    title: "PRP-Therapie (Eigenblut)",
-    img: "/images/prp-banner.webp",
-    srcSet: "/images/prp-banner-240w.webp 240w, /images/prp-banner-360w.webp 360w, /images/prp-banner-480w.webp 480w, /images/prp-banner-640w.webp 640w, /images/prp-banner-720w.webp 720w, /images/prp-banner.webp 800w",
-    short: "Natürliche Zellerneuerung und Gewebsregeneration aus dem eigenen Blut.",
-    full: "Erleben Sie die regenerative Kraft der Eigenbluttherapie (Platelet-Rich Plasma). Diese 100% natürliche Methode nutzt konzentrierte Wachstumsfaktoren aus Ihrem eigenen Blut zur Gewebserneuerung, Förderung der Kollagenproduktion und Stärkung der Haarwurzeln. Ideal als Vampir-Lifting zur Hautverjüngung oder als sanfte Behandlung bei Haarausfall, stets durchgeführt unter strengsten medizinischen Qualitätsstandards in unserer Praxis.",
-  },
-  {
-    slug: "hauseigene-apotheke",
-    title: "Hauseigene Apotheke",
-    img: "/images/services/Hauseigene Apotheke.webp",
-    srcSet: "/images/services/Hauseigene Apotheke-240w.webp 240w, /images/services/Hauseigene Apotheke-360w.webp 360w, /images/services/Hauseigene Apotheke-480w.webp 480w, /images/services/Hauseigene Apotheke.webp 800w",
-    short: "Direkte Medikamentenabgabe und einfache Nachbestellung.",
-    full: "Profitieren Sie von der bequemen und unkomplizierten Medikamentenbestellung via Telefon oder E-Mail an praxis-duebendorf@hin.ch. Durch unsere gut sortierte interne Praxisapotheke stellen wir sicher, dass Sie Ihre benötigten Arzneimittel ohne unnötige Umwege oder lange Wartezeiten direkt vor Ort nach der Konsultation mitnehmen können.",
-  },
-  {
-    slug: "akutsprechstunde",
-    title: "Akutsprechstunde & Dringliche Termine",
-    img: "/images/services/Notfall.webp",
-    srcSet: "/images/services/Notfall-240w.webp 240w, /images/services/Notfall.webp 800w",
-    short: "Reine Termin-Akutsprechstunde bei plötzlichen Beschwerden nach Voranmeldung.",
-    full: "Bei akuten gesundheitlichen Beschwerden wie starken Infekten, Schmerzen oder kleineren Verletzungen vergeben wir dringliche Termine am selben Tag. Eine vorherige telefonische (044 820 10 20) oder Online-Voranmeldung ist zwingend erforderlich – wir sind keine offene Walk-in-Notfallstation.",
-  },
-  {
-    slug: "naturmedizin",
-    title: "Naturmedizin & Ganzheitliche Medizin",
-    img: "/images/services/Naturmedizin.webp",
-    srcSet: "/images/services/Naturmedizin-240w.webp 240w, /images/services/Naturmedizin.webp 800w",
-    short: "Ganzheitliche Behandlungskonzepte und Naturheilverfahren.",
-    full: "Neben der klassischen Schulmedizin bieten wir ganzheitliche Naturmedizin und alternative Heilmethoden an. Zu unseren Schwerpunkten gehört unter anderem die Akupunktur, die sich hervorragend zur Behandlung von chronischen Schmerzen, Migräne oder Stress eignet. Zudem bieten wir hochdosierte Vitamin-C-Infusionen, Eigenbluttherapie und Phythotherapie an. Naturmedizin ist besonders sinnvoll bei chronischen Erschöpfungszuständen, Allergien oder Schlafstörungen. In unserer Praxis in Dübendorf kombinieren wir Schulmedizin und Naturheilkunde für Ihre optimale Gesundheit.",
-  },
+/* The week in the hero. "day" is the English name for JSON-LD and for finding today. */
+export const OPENING = [['09:00', '13:00'], ['14:00', '18:00']];
+export const WEEK = [
+  { short: 'Mo', name: 'Montag', day: 'Monday', open: true },
+  { short: 'Di', name: 'Dienstag', day: 'Tuesday', open: true },
+  { short: 'Mi', name: 'Mittwoch', day: 'Wednesday', open: false },
+  { short: 'Do', name: 'Donnerstag', day: 'Thursday', open: true },
+  { short: 'Fr', name: 'Freitag', day: 'Friday', open: false },
+  { short: 'Sa', name: 'Samstag', day: 'Saturday', open: true },
+  { short: 'So', name: 'Sonntag', day: 'Sunday', open: false },
 ];
 
-export const TEAM = [
-  {
-    name: "Dipl. Arzt Awad Abuawad",
-    slug: "awad-abuawad",
-    href: "/team/awad-abuawad",
-    role: "Praktischer Arzt",
-    roleDetail: "Allgemeinmedizin FMH Leitung Jerumed",
-    initials: "AA",
-    photo: "/images/team/Dr. Awad.webp",
-    photoSrcSet: "/images/team/Dr. Awad-240w.webp 240w, /images/team/Dr. Awad-360w.webp 360w, /images/team/Dr. Awad.webp 480w",
-    bio: "A. Abuawad ist diplomierter Arzt für Allgemeinmedizin und leitet die Hausarztpraxis Dübendorf sowie den Verbund Praxen Jerumed. Mit über 20 Jahren Erfahrung in der Grundversorgung betreut er Patientinnen und Patienten aller Altersgruppen. Sein Schwerpunkt liegt auf der ganzheitlichen Betreuung, Prävention und der persönlichen Arzt-Patient-Beziehung.",
-    languages: "Deutsch, Arabisch",
-  },
-  {
-    name: "Dr. med. (RO) Saskia Rodriguez",
-    slug: "saskia-rodriguez",
-    href: "/team/saskia-rodriguez",
-    role: "Praktische Ärztin",
-    roleDetail: "Allgemeinmedizin Leitung Jerumed",
-    initials: "SR",
-    photo: "/images/team/Dr. Saskia.webp",
-    photoSrcSet: "/images/team/Dr. Saskia-240w.webp 240w, /images/team/Dr. Saskia-360w.webp 360w, /images/team/Dr. Saskia.webp 480w",
-    bio: "Saskia Rodriguez ist diplomierte Ärztin für Allgemeinmedizin und verstärkt unser Praxisteam mit ihrem einfühlsamen Behandlungsansatz. Sie legt besonderen Wert auf eine individuelle Betreuung und nimmt sich Zeit für die Anliegen jeder Patientin und jedes Patienten. Ihr Interesse gilt insbesondere der Frauengesundheit und der Prävention.",
-    languages: "Deutsch, Spanisch, Englisch, Französisch, Rumänisch",
-  },
+/* Absolute links, so the menu also works from the inner pages */
+export const NAV_LINKS = [
+  { label: 'Leistungen', href: '/leistungen' },
+  { label: 'Über uns', href: '/#about' },
+  { label: 'Team', href: '/team' },
+  { label: 'Ratgeber', href: '/ratgeber' },
+  { label: 'FAQ', href: '/#faq' },
+  { label: 'Kontakt', href: '/#contact' },
 ];
 
-export const FOOTER_SERVICES = [
-  { label: "Herzuntersuchung", index: 0 },
-  { label: "Lungenuntersuchungen", index: 1 },
-  { label: "Röntgenuntersuchung", index: 2 },
-  { label: "Ohrenspülung", index: 3 },
-  { label: "Verkehrsmedizin (Stufen 1–3)", dedicatedUrl: "/verkehrsmedizin" },
-  { label: "Check-ups & Atteste", index: 4 },
-  { label: "Eisenmangel", index: 5 },
-  { label: "Labor", index: 6 },
-  { label: "Leistungen & Therapien", index: 7 },
-  { label: "Weitere Untersuchungen", index: 8 },
-  { label: "Urologie", index: 9 },
-  { label: "PRP-Therapie (Eigenblut)", index: 10 },
-  { label: "Hauseigene Apotheke", index: 11 },
-  { label: "Naturmedizin & Longevity", id: "naturmedizin" },
+/* Pages for places and topics, linked in the footer */
+export const LOCAL_LINKS = [
+  { label: 'Neue Patientinnen und Patienten', href: '/hausarzt-duebendorf' },
+  { label: 'Hausarzt für Stettbach', href: '/hausarzt-stettbach' },
+  { label: 'Check-up oder Fahreignung', href: '/check-up-fahreignung-duebendorf' },
+  { label: 'Weitere Untersuchungen', href: '/leistungen/weitere-untersuchungen' },
+  { label: 'Regenerative Medizin & Longevity', href: '/#naturmedizin' },
 ];
 
 export const FOOTER_PARTNERS = [
-  { label: "Jerumed Shop", link: "https://jerumed.com" },
-  { label: "Praxen Jerumed", link: "https://praxen-jerumed.ch/en"},
-  { label: "Praxis Altstetten", link: "https://www.praxis-altstetten.ch/"},
-  { label: "Ästhetische Medizin", link: "https://www.med-esthec.ch" },
-  { label: "Hausarztpraxis am Seefeld", link: "https://www.praxis-seefeld.ch" },
-  { label: "Hausarztpraxis Winterthur", link: "https://hausarztpraxis-winterthur.ch" },
-  { label: "Praxis Wald", link: "https://praxis-felsenau.ch" },
-  { label: "Labor Team", link: "https://www.laborteam.ch" }
-];
-
-export const NAV_LINKS = [
-  { label: "Startseite", id: "hero" },
-  { label: "Leistungen", id: "services" },
-  { label: "Über uns", id: "about" },
-  { label: "Team", id: "team" },
-  { label: "Kontakt", id: "contact" },
-];
-
-export const FEATURES = [
-  { label: "Präzise Diagnostik", sub: "Modernste Technik", iconKey: "diagnostik", desc: "Schnelle und zuverlässige Befundung dank fortschrittlicher technologischer Ausstattung. Untersuchungen wie internes Labor, EKG und Spirometrie absolvieren wir direkt und bequem vor Ort." },
-  { label: "Internes Labor", sub: "Schnelle Befunde", iconKey: "labor", desc: "Unser internes Labor ermöglicht umgehende Auswertungen von Blut- und Urinproben. Wir bieten zudem HIV-Schnelltests sowie spezifische genetische Abklärungen im Bereich Übergewicht an." },
-  { label: "Hauseigene Apotheke", sub: "Medikamente direkt bestellen", iconKey: "apotheke", desc: "Beziehen Sie Ihre Medikamente unkompliziert direkt bei uns. Bestellungen nehmen wir jederzeit gerne per Telefon oder E-Mail entgegen, um Ihnen zusätzliche Wege zu ersparen." },
-  { label: "Ganzheitliche Prävention", sub: "Vorsorge & Beratung", iconKey: "praevention", desc: "Wir legen grossen Wert auf die Erhaltung Ihrer Gesundheit. Durch individuelle Check-ups und kompetente persönliche Beratung beugen wir Krankheiten aktiv vor und stärken Ihr Wohlbefinden." },
+  { label: 'Praxen Jerumed', link: 'https://praxen-jerumed.ch/de' },
+  { label: 'Hausarztpraxis Zürich-Altstetten', link: 'https://praxis-altstetten.ch/' },
+  { label: 'Hausarztpraxis am Seefeld', link: 'https://www.praxis-seefeld.ch/' },
+  { label: 'Hausarztpraxis Winterthur', link: 'https://hausarztpraxis-winterthur.ch/' },
+  { label: 'Praxis Felsenau', link: 'https://praxis-felsenau.ch/' },
+  { label: 'Ästhetische Medizin', link: 'https://www.med-esthec.ch/' },
+  { label: 'Jerumed Shop', link: 'https://jerumed.com/' },
+  { label: 'Labor Team', link: 'https://www.laborteam.ch/' },
 ];
 
 export const NATURMEDIZIN = [
