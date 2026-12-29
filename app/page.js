@@ -12,7 +12,6 @@ import HeroSection from '@/components/HeroSection';
 import ServiceIndex from '@/components/ServiceIndex';
 import ArticleTile from '@/components/ArticleTile';
 import LongevityIsland from '@/components/LongevityIsland';
-import FillList from '@/components/FillList';
 import FaqList from '@/components/FaqList';
 import MapEmbed from '@/components/MapEmbed';
 import WeekStrip from '@/components/WeekStrip';
@@ -102,16 +101,16 @@ export default function HomePage() {
             <p>Sie sind Ihre festen Ansprechpersonen: bei akuten Beschwerden, chronischen Krankheiten und in der Vorsorge.</p>
             <Link href="/team" className="textLink">Unser Team kennenlernen</Link>
           </div>
-          <FillList className="teamWindows">
-            {TEAM.map((d, i) => (
-              <li key={d.slug} style={{ '--i': i }}>
+          <ul className="teamWindows" role="list">
+            {TEAM.map((d) => (
+              <li key={d.slug}>
                 <div className="teamPhoto"><Image src={d.photo} alt={d.name} fill loading="lazy" sizes="(max-width: 700px) 44vw, 340px" /></div>
                 <h3><Link href={`/team/${d.slug}`}>{d.name}</Link></h3>
                 <p>{d.role}</p>
                 <p>{d.languages}</p>
               </li>
             ))}
-          </FillList>
+          </ul>
         </div>
       </section>
 
