@@ -17,7 +17,7 @@ export default function SiteFooter() {
         <div className="footerGrid">
           <div>
             <div className="footerLogo">
-              <Image src={SITE.logoUrl} alt={SITE.name} className="footerLogoImg" width={800} height={172} sizes="230px" />
+              <Image src="/images/logo-hell.webp" alt={SITE.name} className="footerLogoImg" width={658} height={124} sizes="230px" />
             </div>
             <p className="footerText">Ihre Hausarztpraxis in Dübendorf, auch samstags mit Termin.</p>
             <p className="footerPartnerLabel">Partner</p>
