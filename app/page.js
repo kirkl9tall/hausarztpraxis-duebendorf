@@ -86,11 +86,13 @@ export default function HomePage() {
 
       <section className="partner" aria-labelledby="partner-title">
         <div className="wrap">
-          <Image src="/images/medesthec-logo.webp" alt="Med-Esthec" width={146} height={146} sizes="146px" loading="lazy" />
-          <div>
-            <h2 id="partner-title">Partnerschaft für Ästhetische Medizin</h2>
-            <p>Für ästhetische Behandlungen arbeiten wir mit Med-Esthec zusammen.</p>
-            <a href="https://www.med-esthec.ch" {...newTab} className="textLink">Zu Med-Esthec</a>
+          <div className="partnerCard">
+            <Image src="/images/medesthec-logo.webp" alt="Med-Esthec" width={132} height={132} sizes="132px" loading="lazy" />
+            <div>
+              <h2 id="partner-title">Partnerschaft für Ästhetische Medizin</h2>
+              <p>Für ästhetische Behandlungen arbeiten wir mit Med-Esthec zusammen.</p>
+            </div>
+            <a href="https://www.med-esthec.ch/" target="_blank" rel="noopener noreferrer" className="btn">Zu Med-Esthec</a>
           </div>
         </div>
       </section>
