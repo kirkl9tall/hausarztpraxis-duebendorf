@@ -8,6 +8,7 @@ import SiteFooter from '@/components/SiteFooter';
 import StickyMobileCTA from '@/components/StickyMobileCTA';
 import CookieConsent from '@/components/CookieConsent';
 import AnalyticsTracker from '@/components/AnalyticsTracker';
+import ScrollMotion from '@/components/ScrollMotion';
 
 /* The font is served from our own domain */
 const schibsted = Schibsted_Grotesk({ subsets: ['latin'], variable: '--font-schibsted', display: 'swap' });
@@ -56,6 +57,7 @@ export default function RootLayout({ children }) {
         {children}
         <SiteFooter />
         <StickyMobileCTA />
+        <ScrollMotion />
       </body>
     </html>
   );
