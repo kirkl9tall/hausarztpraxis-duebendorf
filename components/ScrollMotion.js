@@ -12,7 +12,7 @@ const BARS = '.weekStripBar';
 const TEXTS = [
   '.aboutText > *', '.sectionHead > *', '.partner .wrap > *', '.teamWindows li > :not(.teamPhoto)', '.tileText',
   '.faq .wrap > h2', '.contactText > :not(.weekStrip)', '.booking > div', '.rowText', '.rowDetails', '.indexGroupTitle',
-  '.prpSectionHeader', '.prpFilterBar', '.prose > section', '.block > h2', '.linkList > li', '.doctorLinks > li',
+  '.prpSectionHeader', '.prpFilterBar', '.prose > section', '.block > h2', '.linkList > li', '.doctorLinks > li', '.groupTeamHead', '.groupTeamList > li',
   '.blogAll > h2', '.news li', '.toc', '.articleNote', '.teamList li > div:not(.teamPhoto)', '.pager a', '.footerGrid > *',
 ].join(', ');
 const BLOCKS = [PHOTOS, BARS, TEXTS].join(', ');

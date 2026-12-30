@@ -16,6 +16,7 @@ import FaqList from '@/components/FaqList';
 import MapEmbed from '@/components/MapEmbed';
 import WeekStrip from '@/components/WeekStrip';
 import { PhoneIcon, CalendarIcon, ArrowRightIcon, StarIcon } from '@/components/Icons';
+import GroupTeam from '@/components/GroupTeam';
 
 export const metadata = pageMeta({
   title: 'Hausarzt in Dübendorf',
@@ -111,6 +112,7 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
+          <GroupTeam Heading="h3" />
         </div>
       </section>
 
