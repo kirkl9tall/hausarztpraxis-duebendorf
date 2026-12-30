@@ -1,6 +1,6 @@
 'use client';
 import { useState } from 'react';
-import { SITE } from '@/data/siteData';
+import { SITE, OPENING, WEEK } from '@/data/siteData';
 import { CalendarIcon } from './Icons';
 import { trackBookingClick, trackNaturmedizinModal } from '@/lib/analytics';
 
@@ -436,20 +436,12 @@ export default function PrpLongevitySection({ onOpenModal }) {
     'telephone': '+41 44 820 10 20',
     'image': 'https://hausarztpraxis-duebendorf.ch/og-image.jpg',
     'priceRange': 'CHF',
-    'openingHoursSpecification': [
-      {
-        '@type': 'OpeningHoursSpecification',
-        'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-        'opens': '08:30',
-        'closes': '18:00'
-      },
-      {
-        '@type': 'OpeningHoursSpecification',
-        'dayOfWeek': ['Saturday'],
-        'opens': '09:00',
-        'closes': '16:00'
-      }
-    ],
+    'openingHoursSpecification': OPENING.map(([opens, closes]) => ({
+      '@type': 'OpeningHoursSpecification',
+      'dayOfWeek': WEEK.filter((d) => d.open).map((d) => d.day),
+      opens,
+      closes
+    })),
     'address': {
       '@type': 'PostalAddress',
       'streetAddress': 'Leepüntstrasse 5',
