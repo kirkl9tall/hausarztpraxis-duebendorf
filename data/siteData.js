@@ -44,7 +44,7 @@ export const WEEK = [
 export const NAV_LINKS = [
   { label: 'Leistungen', href: '/leistungen' },
   { label: 'Über uns', href: '/#about' },
-  { label: 'Team', href: '/team' },
+  { label: 'Team', href: '/#team' },
   { label: 'Ratgeber', href: '/ratgeber' },
   { label: 'FAQ', href: '/#faq' },
   { label: 'Kontakt', href: '/#contact' },

@@ -15,6 +15,8 @@ export default function SiteHeader() {
   /* The menu entry of the page that is open. Verkehrsmedizin is a service with a short address. */
   const current = (href) => {
     if (path === href) return 'page';
+    /* The menu goes to the team on the homepage; the team page belongs to the same entry */
+    if (href === '/#team' && path === '/team') return 'true';
     if (path.startsWith(`${href}/`) || (href === '/leistungen' && path === '/verkehrsmedizin')) return 'true';
     return undefined;
   };
