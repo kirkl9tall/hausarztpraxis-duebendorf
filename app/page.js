@@ -5,6 +5,7 @@ import { SERVICES_INTRO } from '@/data/services';
 import { ARTICLES } from '@/data/articles';
 import { HOME_FAQ } from '@/data/homeFaq';
 import { TEAM } from '@/data/team';
+import { GROUP_TEAM } from '@/data/groupTeam';
 import { CLINIC_FULL, CLINIC_ID } from '@/data/clinicSchema';
 import { pageMeta } from '@/data/pageMeta';
 import JsonLd from '@/components/JsonLd';
@@ -16,7 +17,14 @@ import FaqList from '@/components/FaqList';
 import MapEmbed from '@/components/MapEmbed';
 import WeekStrip from '@/components/WeekStrip';
 import { PhoneIcon, CalendarIcon, ArrowRightIcon, StarIcon } from '@/components/Icons';
-import GroupTeam from '@/components/GroupTeam';
+import DoctorIcon from '@/components/DoctorIcon';
+import TeamFocus from '@/components/TeamFocus';
+
+/* The doctors of this practice first, then the colleagues of the other Praxen Jerumed */
+const WHOLE_TEAM = [
+  ...TEAM.map((d) => ({ ...d, href: `/team/${d.slug}`, places: 'Dübendorf' })),
+  ...GROUP_TEAM.map((d) => ({ ...d, href: d.url })),
+];
 
 export const metadata = pageMeta({
   title: 'Hausarzt in Dübendorf',
@@ -100,21 +108,22 @@ export default function HomePage() {
       <section id="team" className="team" aria-labelledby="team-title">
         <div className="wrap">
           <div className="sectionHead">
-            <h2 id="team-title">Ihre Ärztin und Ihr Arzt</h2>
-            <p>Sie sind Ihre festen Ansprechpersonen: bei akuten Beschwerden, chronischen Krankheiten und in der Vorsorge.</p>
+            <h2 id="team-title">Unser Ärzteteam in Dübendorf und den Praxen Jerumed</h2>
+            <p>Bei jeder Person steht, wo ihre Sprechstunde stattfindet.</p>
             <Link href="/team" className="textLink">Unser Team kennenlernen</Link>
           </div>
-          <ul className="teamWindows" role="list">
-            {TEAM.map((d) => (
-              <li key={d.slug}>
-                <div className="teamPhoto"><Image src={d.photo} alt={d.name} fill loading="lazy" sizes="(max-width: 700px) 44vw, 340px" /></div>
-                <h3><Link href={`/team/${d.slug}`}>{d.name}</Link></h3>
-                <p>{d.role}</p>
-                <p>{d.languages}</p>
+          <TeamFocus />
+          <ul className="teamWindows teamAll" role="list">
+            {WHOLE_TEAM.map((d) => (
+              <li key={d.href}>
+                <div className="teamPhoto">{d.photo ? <Image src={d.photo} alt={d.name} fill loading="lazy" sizes="(max-width: 640px) 46vw, 260px" /> : <span className="teamIcon"><DoctorIcon /></span>}</div>
+                <h3><Link href={d.href} {...(d.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{d.name}</Link></h3>
+                {d.role && <p>{d.role}</p>}
+                {d.languages && <p>{d.languages}</p>}
+                <p className="teamPlace">Sprechstunde in: {d.places}</p>
               </li>
             ))}
           </ul>
-          <GroupTeam Heading="h3" />
         </div>
       </section>
 

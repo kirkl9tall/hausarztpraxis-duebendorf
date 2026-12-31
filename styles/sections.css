@@ -262,3 +262,24 @@
   .homeBlog .sectionHead { grid-template-columns: 1fr; }
   .contact dl > div { grid-template-columns: 1fr; }
 }
+
+/* Home: the whole team of the Praxen Jerumed in small cards of one kind: seven in a row on a wide
+   screen, two in a row on a phone. The card under the mouse, the finger or the keyboard grows. */
+.teamAll { display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 22px 14px; }
+.teamAll > * { position: relative; flex: 0 0 calc((100% - 14px) / 2 - .1px); min-width: 0; transition: transform .35s cubic-bezier(.2, .8, .2, 1), opacity .35s; }
+@media (min-width: 641px) { .teamAll { gap: 18px; } .teamAll > * { flex-basis: calc((100% - 3 * 18px) / 4 - .1px); } }
+@media (min-width: 1101px) { .teamAll > * { flex-basis: calc((100% - 6 * 18px) / 7 - .1px); } }
+.teamAll > [data-focus], .teamAll > :has(:focus-visible) { z-index: 2; transform: scale(1.09); }
+@media (hover: hover) {
+  .teamAll:hover > :not(:hover, [data-waiting]) { opacity: .7; }
+  .teamAll > :hover { z-index: 2; transform: scale(1.13); }
+}
+@media (prefers-reduced-motion: reduce) { .teamAll > * { transition: none; } }
+.teamAll :is(h3, p) { overflow-wrap: break-word; hyphens: manual; }
+.team .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; }
+.teamAll .teamPhoto { width: min(100%, 120px); margin-inline: auto; }
+.teamAll h3 { margin: 12px 0 4px; font-size: 1rem; line-height: 1.3; }
+.teamAll p { font-size: .875rem; line-height: 1.45; }
+.teamPlace { margin-top: 4px; font-weight: 700; color: var(--navy); }
+.teamIcon { position: absolute; inset: 0; color: var(--navy); }
+.teamIcon svg { display: block; width: 100%; height: 100%; }
